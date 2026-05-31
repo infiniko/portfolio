@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 import { Spotlight } from "./ui/spotlight-new";
 import { TextGenerateEffect } from "./ui/text-generate-effect";
+import HeroButton from "./HeroButton";
 
 const Hero = () => {
   return (
@@ -26,8 +27,14 @@ const Hero = () => {
           </h2>
           <TextGenerateEffect
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
-            words="placeholder for the header...."
+            words="placeholder for the header is it working or not??..."
           />
+          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
+            Hi, I&apos;m Abhishek, a React.js developer based in IN
+          </p>
+          <a href="#about">
+            <HeroButton />
+          </a>
         </div>
       </div>
     </div>
